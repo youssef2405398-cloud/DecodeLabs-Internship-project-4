@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs - Intern Management Ecosystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Industrial Training Kit: Project 4</h1>
+        <p>Unified Systems: Frontend & Backend Integration Loop</p>
+    </header>
+
+    <main class="container">
+        <section class="card form-section">
+            <h2>Add New Intern</h2>
+            <form id="internForm">
+                <div class="form-group">
+                    <label for="internName">Full Name:</label>
+                    <input type="text" id="internName" placeholder="e.g. Alex" required>
+                </div>
+                <div class="form-group">
+                    <label for="internRole">Role Assignment:</label>
+                    <input type="text" id="internRole" placeholder="e.g. Intern" required>
+                </div>
+                <button type="submit" id="submitBtn">Submit Registration</button>
+            </form>
+        </section>
+
+        <section class="card display-section">
+            <div class="display-header">
+                <h2>Active Intern Rosters</h2>
+                <button id="loadBtn">Fetch Interns List</button>
+            </div>
+
+            <div id="loader" class="loader hidden">Communicating with Server Database...</div>
+            
+            <div id="errorBanner" class="error-banner hidden"></div>
+
+            <ul id="internList" class="data-vault-list">
+                </ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
